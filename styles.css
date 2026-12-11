@@ -61,14 +61,15 @@ header .container {
     padding: 16px 24px;
 }
 
-.container .logo img {
-  max-height: 60px; /* Adjust this value as needed */
-  width: auto;
+/* Reduce header background height when scrolling */
+header.scrolled .container {
+    padding-top: 5px;
+    padding-bottom: 5px;
 }
 
-.scrolled .logo img {
-  filter: brightness(0) invert(0); /* black */
-  
+.container .logo img {
+  max-height: 78px; /* Adjust this value as needed */
+  width: auto;
 }
 
 .logo {
